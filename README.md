@@ -1,0 +1,12 @@
+# rust-base64-encoder-decoder-core - paras77612 Project - Open-Source Project
+Zero-dependency Base64 encoder/decoder library.
+Run: `cargo run`
+
+---
+*Maintained and deployed by the rust-base64-encoder-decoder-core team.*
+
+---
+*Released under the MIT License by Sassywow.*
+
+---
+*Released under the MIT License by paras77612.*
